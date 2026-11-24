@@ -1,0 +1,16 @@
+{
+    "_index": "_index",
+    "column-order": [
+        "phase",
+        "leiden_rna_r01",
+        "leiden_rna_r02",
+        "leiden_rna_r03",
+        "leiden_rna_r04",
+        "leiden_rna_r05",
+        "leiden_rna_r07",
+        "leiden_rna_r10",
+        "cell_type"
+    ],
+    "encoding-type": "dataframe",
+    "encoding-version": "0.2.0"
+}

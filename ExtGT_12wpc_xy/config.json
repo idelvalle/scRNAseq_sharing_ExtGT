@@ -1,0 +1,155 @@
+{
+  "version": "1.0.17",
+  "name": "ExtGT_12wpc_xy",
+  "description": "",
+  "datasets": [
+    {
+      "uid": "A",
+      "name": "ExtGT_12wpc_xy",
+      "files": [
+        {
+          "fileType": "anndata.zarr",
+          "url": "https://idelvalle.github.io/scRNAseq_sharing_ExtGT/ExtGT_12wpc_xy/A/0/f47e456e-ec8a-4682-8b1b-ce423340da9f.adata.zarr",
+          "options": {
+            "obsEmbedding": [
+              {
+                "path": "obsm/X_umap",
+                "dims": [
+                  0,
+                  1
+                ],
+                "embeddingType": "UMAP"
+              }
+            ],
+            "obsSets": [
+              {
+                "name": "phase",
+                "path": "obs/phase"
+              },
+              {
+                "name": "leiden_rna_r01",
+                "path": "obs/leiden_rna_r01"
+              },
+              {
+                "name": "leiden_rna_r02",
+                "path": "obs/leiden_rna_r02"
+              },
+              {
+                "name": "leiden_rna_r03",
+                "path": "obs/leiden_rna_r03"
+              },
+              {
+                "name": "leiden_rna_r04",
+                "path": "obs/leiden_rna_r04"
+              },
+              {
+                "name": "leiden_rna_r05",
+                "path": "obs/leiden_rna_r05"
+              },
+              {
+                "name": "leiden_rna_r07",
+                "path": "obs/leiden_rna_r07"
+              },
+              {
+                "name": "leiden_rna_r10",
+                "path": "obs/leiden_rna_r10"
+              },
+              {
+                "name": "cell_type",
+                "path": "obs/cell_type"
+              }
+            ],
+            "obsFeatureMatrix": {
+              "path": "X",
+              "initialFeatureFilterPath": "var/highly_variable"
+            }
+          },
+          "coordinationValues": {
+            "obsType": "cell"
+          }
+        }
+      ]
+    }
+  ],
+  "coordinationSpace": {
+    "dataset": {
+      "A": "A"
+    },
+    "embeddingType": {
+      "A": "UMAP"
+    },
+    "obsType": {
+      "A": "cell"
+    }
+  },
+  "layout": [
+    {
+      "component": "scatterplot",
+      "coordinationScopes": {
+        "dataset": "A",
+        "embeddingType": "A",
+        "obsType": "A"
+      },
+      "x": 0,
+      "y": 0,
+      "w": 6,
+      "h": 6
+    },
+    {
+      "component": "obsSets",
+      "coordinationScopes": {
+        "dataset": "A",
+        "obsType": "A"
+      },
+      "x": 6,
+      "y": 0,
+      "w": 6,
+      "h": 3
+    },
+    {
+      "component": "featureList",
+      "coordinationScopes": {
+        "dataset": "A",
+        "obsType": "A"
+      },
+      "x": 6,
+      "y": 3,
+      "w": 6,
+      "h": 3
+    },
+    {
+      "component": "obsSetFeatureValueDistribution",
+      "coordinationScopes": {
+        "dataset": "A",
+        "obsType": "A"
+      },
+      "x": 0,
+      "y": 6,
+      "w": 3,
+      "h": 6
+    },
+    {
+      "component": "obsSetSizes",
+      "coordinationScopes": {
+        "dataset": "A",
+        "obsType": "A"
+      },
+      "x": 3,
+      "y": 6,
+      "w": 3,
+      "h": 6
+    },
+    {
+      "component": "heatmap",
+      "coordinationScopes": {
+        "dataset": "A",
+        "obsType": "A"
+      },
+      "x": 6,
+      "y": 6,
+      "w": 6,
+      "h": 6
+    }
+  ],
+  "initStrategy": "auto"
+}
